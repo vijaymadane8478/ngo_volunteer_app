@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "777577636654",
+    "project_id": "ngoapp-b0708",
+    "storage_bucket": "ngoapp-b0708.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777577636654:android:b6b5242c176f3cd59110bf",
+        "android_client_info": {
+          "package_name": "com.example.ngo_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnMCjp3ks2btJIV9zlf8Vb2V7MatYSRqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
